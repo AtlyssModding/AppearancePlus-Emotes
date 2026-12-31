@@ -8,8 +8,8 @@ Adds five emotes from an old AppearancePlus beta build, few of which were export
 - **OG Taunt**
 ## Contacts & Help
 - If you need to contact us or need general modding help, join the [**ATLYSS Modding Central**](https://discord.gg/hQceRJ7pEW) Discord server.
-- To create your own emote pack, follow WolfKann's [**Atlyss Custom Emotes**](https://github.com/WolfKann/Atlyss-Custom-Emotes/wiki) guide.
-- Source assets available on [**Github**](https://github.com/AtlyssModding/AppearancePlus-Emotes).
+- To create your own emote pack, follow the [**"ATLYSS Custom Emotes Creation"**](https://github.com/AtlyssModding/ATLYSS-Custom-Emotes-Creation/wiki) guide.
+- Source assets available on [**GitHub**](https://github.com/AtlyssModding/AppearancePlus-Emotes).
 ## Credits
 This is a fork/reupload of the deprecated [Appearence Plus Emote Pack](https://thunderstore.io/c/atlyss/p/ZenFishes/Appearence_Plus_Emote_Pack/).\
 License is **CC BY-NC-SA** ([**Attribution-NonCommercial-ShareAlike 4.0 International**](https://creativecommons.org/licenses/by-nc-sa/4.0/)).
